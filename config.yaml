@@ -1,0 +1,40 @@
+# API Forwarder Configuration
+
+# Target domain to forward requests to (required)
+# Example: "https://api.example.com" or "https://httpbin.org" for testing
+target_domain: "https://api.example.com"
+
+# Local listen port (default: 8080)
+listen_port: 8080
+
+# Request headers to forward (whitelist)
+# All other headers will be stripped
+request_headers_whitelist:
+  - authorization
+  - x-api-key
+  - x-auth-token
+  - api-key
+  - apikey
+  - cookie
+  - content-type
+  - content-length
+  - accept
+  - accept-encoding
+  - accept-language
+  - user-agent
+
+# Response headers to preserve (whitelist)
+# All other headers will be stripped
+response_headers_whitelist:
+  - content-type
+  - content-length
+  - set-cookie
+  - www-authenticate
+  - authorization
+  - cache-control
+  - expires
+  - last-modified
+  - etag
+  - location
+  - content-encoding
+  - transfer-encoding
